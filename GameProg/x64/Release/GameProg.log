@@ -1,0 +1,4 @@
+﻿  keyboard.cpp
+  main.cpp
+  test.cpp
+C:\Users\kazuT\Desktop\GameProg\GameProg\main.cpp(2,10): error C1083: include ファイルを開けません。'Player.h':No such file or directory

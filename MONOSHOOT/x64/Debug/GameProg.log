@@ -1,0 +1,30 @@
+﻿  enemy.cpp
+  enemy_shot.cpp
+  graph.cpp
+  ini.cpp
+  keyboard.cpp
+  load.cpp
+  main.cpp
+  map.cpp
+  menu.cpp
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(41,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(52,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(63,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(83,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(94,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(105,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(116,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(142,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(164,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(193,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(196,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(199,17): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(216,25): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\menu.cpp(220,21): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  mouse.cpp
+  player.cpp
+  player_shot.cpp
+  Sound.cpp
+  systemmanager.cpp
+  コードを生成中...
+  GameProg.vcxproj -> D:\Game Files\Original_Games\MONOSHOOT\MONOSHOOT\x64\Debug\MONOSHOOT.exe

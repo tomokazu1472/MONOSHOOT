@@ -1,0 +1,10 @@
+﻿  map.cpp
+  player.cpp
+D:\Game Files\Original_Games\彩\彩\player.cpp(34,20): warning C4244: '+=': 'double' から 'int' への変換です。データが失われる可能性があります。
+D:\Game Files\Original_Games\彩\彩\player.cpp(35,20): warning C4244: '+=': 'double' から 'int' への変換です。データが失われる可能性があります。
+D:\Game Files\Original_Games\彩\彩\player.cpp(61,34): warning C4244: '引数': 'double' から 'float' への変換です。データが失われる可能性があります。
+D:\Game Files\Original_Games\彩\彩\player.cpp(61,24): warning C4244: '引数': 'double' から 'float' への変換です。データが失われる可能性があります。
+  コードを生成中...
+player.obj : error LNK2005: "int mapx" (?mapx@@3HA) は既に map.obj で定義されています。
+player.obj : error LNK2005: "int mapy" (?mapy@@3HA) は既に map.obj で定義されています。
+D:\Game Files\Original_Games\彩\彩\x64\Debug\GameProg.exe : fatal error LNK1169: 1 つ以上の複数回定義されているシンボルが見つかりました。
